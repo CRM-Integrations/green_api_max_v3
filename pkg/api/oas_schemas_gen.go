@@ -12860,6 +12860,9 @@ func (*WaInstanceIdInstanceSendMessageApiTokenInstancePostOKHeaders) waInstanceI
 type WaInstanceIdInstanceSendMessageApiTokenInstancePostReq struct {
 	ChatId  OptString `json:"chatId"`
 	Message OptString `json:"message"`
+	// Время показа уведомления набора сообщения в чате
+	// собеседника в миллисекундах.
+	TypingTime OptInt `json:"typingTime"`
 }
 
 // GetChatId returns the value of ChatId.
@@ -12872,6 +12875,11 @@ func (s *WaInstanceIdInstanceSendMessageApiTokenInstancePostReq) GetMessage() Op
 	return s.Message
 }
 
+// GetTypingTime returns the value of TypingTime.
+func (s *WaInstanceIdInstanceSendMessageApiTokenInstancePostReq) GetTypingTime() OptInt {
+	return s.TypingTime
+}
+
 // SetChatId sets the value of ChatId.
 func (s *WaInstanceIdInstanceSendMessageApiTokenInstancePostReq) SetChatId(val OptString) {
 	s.ChatId = val
@@ -12880,6 +12888,11 @@ func (s *WaInstanceIdInstanceSendMessageApiTokenInstancePostReq) SetChatId(val O
 // SetMessage sets the value of Message.
 func (s *WaInstanceIdInstanceSendMessageApiTokenInstancePostReq) SetMessage(val OptString) {
 	s.Message = val
+}
+
+// SetTypingTime sets the value of TypingTime.
+func (s *WaInstanceIdInstanceSendMessageApiTokenInstancePostReq) SetTypingTime(val OptInt) {
+	s.TypingTime = val
 }
 
 type WaInstanceIdInstanceSendTypingApiTokenInstancePostBadRequest struct {

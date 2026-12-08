@@ -722,9 +722,17 @@ paths:
                   format: utc-millisec
                 message:
                   type: string
+                typingTime:
+                  type: integer
+                  minimum: 1000
+                  maximum: 20000
+                  description: >-
+                    Время показа уведомления набора сообщения в чате собеседника
+                    в миллисекундах
             example:
               chatId: '10000000'
               message: Я использую GREEN-API для отправки этого сообщения!
+              typingTime: 10000
     parameters:
       - name: idInstance
         in: path

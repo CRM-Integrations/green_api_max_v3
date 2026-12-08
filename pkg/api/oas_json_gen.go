@@ -9688,11 +9688,18 @@ func (s *WaInstanceIdInstanceSendMessageApiTokenInstancePostReq) encodeFields(e 
 			s.Message.Encode(e)
 		}
 	}
+	{
+		if s.TypingTime.Set {
+			e.FieldStart("typingTime")
+			s.TypingTime.Encode(e)
+		}
+	}
 }
 
-var jsonFieldsNameOfWaInstanceIdInstanceSendMessageApiTokenInstancePostReq = [2]string{
+var jsonFieldsNameOfWaInstanceIdInstanceSendMessageApiTokenInstancePostReq = [3]string{
 	0: "chatId",
 	1: "message",
+	2: "typingTime",
 }
 
 // Decode decodes WaInstanceIdInstanceSendMessageApiTokenInstancePostReq from json.
@@ -9722,6 +9729,16 @@ func (s *WaInstanceIdInstanceSendMessageApiTokenInstancePostReq) Decode(d *jx.De
 				return nil
 			}(); err != nil {
 				return errors.Wrap(err, "decode field \"message\"")
+			}
+		case "typingTime":
+			if err := func() error {
+				s.TypingTime.Reset()
+				if err := s.TypingTime.Decode(d); err != nil {
+					return err
+				}
+				return nil
+			}(); err != nil {
+				return errors.Wrap(err, "decode field \"typingTime\"")
 			}
 		default:
 			return d.Skip()
