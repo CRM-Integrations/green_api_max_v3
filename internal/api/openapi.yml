@@ -432,7 +432,6 @@ paths:
                     nullable: true
                   urlAvatar:
                     type: string
-                    format: uri
                   setProfilePicture:
                     type: boolean
               example:
@@ -585,7 +584,6 @@ paths:
                 properties:
                   avatar:
                     type: string
-                    format: uri
                   phone:
                     type: integer
                   stateInstance:
@@ -1013,7 +1011,6 @@ paths:
                 properties:
                   urlFile:
                     type: string
-                    format: uri
               example:
                 urlFile: >-
                   https://sw-media-out.storage.yandexcloud.net/3100000001/95917013-579d-429f-9145-469865c4a6e8.jpg
@@ -1661,7 +1658,6 @@ paths:
                 properties:
                   downloadUrl:
                     type: string
-                    format: uri
               example:
                 downloadUrl: >-
                   https://i.oneme.ru/i?r=BTE2sh_eZW7g8kugOdIm2NotBPGJiDHPpKQP3fE_vh2BE1holGE_adbUwUqCIPQgiOI
@@ -2686,7 +2682,6 @@ paths:
                     format: utc-millisec
                   groupInviteLink:
                     type: string
-                    format: uri
               example:
                 created: true
                 chatId: '-10000000000000'
@@ -4673,7 +4668,6 @@ paths:
                     type: string
                   urlAvatar:
                     type: string
-                    format: uri
                   setGroupPicture:
                     type: boolean
               example:
@@ -5619,7 +5613,6 @@ paths:
                 properties:
                   urlAvatar:
                     type: string
-                    format: uri
               example:
                 urlAvatar: >-
                   https://i.oneme.ru/i?r=BTE2sh_eZW7g8kugOdIm2NotBPGJiDHPpKQP3fE_vh2BE1holGE_adbUwUqCIPQgiOI
@@ -5933,7 +5926,6 @@ paths:
                 properties:
                   avatar:
                     type: string
-                    format: uri
                   name:
                     type: string
                   contactName:

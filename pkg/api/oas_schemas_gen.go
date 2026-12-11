@@ -3300,7 +3300,7 @@ func (*WaInstanceIdInstanceCreateGroupApiTokenInstancePostBadRequestHeaders) waI
 type WaInstanceIdInstanceCreateGroupApiTokenInstancePostOK struct {
 	Created         OptBool   `json:"created"`
 	ChatId          OptString `json:"chatId"`
-	GroupInviteLink OptURI    `json:"groupInviteLink"`
+	GroupInviteLink OptString `json:"groupInviteLink"`
 }
 
 // GetCreated returns the value of Created.
@@ -3314,7 +3314,7 @@ func (s *WaInstanceIdInstanceCreateGroupApiTokenInstancePostOK) GetChatId() OptS
 }
 
 // GetGroupInviteLink returns the value of GroupInviteLink.
-func (s *WaInstanceIdInstanceCreateGroupApiTokenInstancePostOK) GetGroupInviteLink() OptURI {
+func (s *WaInstanceIdInstanceCreateGroupApiTokenInstancePostOK) GetGroupInviteLink() OptString {
 	return s.GroupInviteLink
 }
 
@@ -3329,7 +3329,7 @@ func (s *WaInstanceIdInstanceCreateGroupApiTokenInstancePostOK) SetChatId(val Op
 }
 
 // SetGroupInviteLink sets the value of GroupInviteLink.
-func (s *WaInstanceIdInstanceCreateGroupApiTokenInstancePostOK) SetGroupInviteLink(val OptURI) {
+func (s *WaInstanceIdInstanceCreateGroupApiTokenInstancePostOK) SetGroupInviteLink(val OptString) {
 	s.GroupInviteLink = val
 }
 
@@ -4343,16 +4343,16 @@ func (*WaInstanceIdInstanceDownloadFileApiTokenInstancePostBadRequest) waInstanc
 }
 
 type WaInstanceIdInstanceDownloadFileApiTokenInstancePostOK struct {
-	DownloadUrl OptURI `json:"downloadUrl"`
+	DownloadUrl OptString `json:"downloadUrl"`
 }
 
 // GetDownloadUrl returns the value of DownloadUrl.
-func (s *WaInstanceIdInstanceDownloadFileApiTokenInstancePostOK) GetDownloadUrl() OptURI {
+func (s *WaInstanceIdInstanceDownloadFileApiTokenInstancePostOK) GetDownloadUrl() OptString {
 	return s.DownloadUrl
 }
 
 // SetDownloadUrl sets the value of DownloadUrl.
-func (s *WaInstanceIdInstanceDownloadFileApiTokenInstancePostOK) SetDownloadUrl(val OptURI) {
+func (s *WaInstanceIdInstanceDownloadFileApiTokenInstancePostOK) SetDownloadUrl(val OptString) {
 	s.DownloadUrl = val
 }
 
@@ -5148,7 +5148,7 @@ func (s *WaInstanceIdInstanceForwardMessagesApiTokenInstancePostReq) SetTypingTi
 }
 
 type WaInstanceIdInstanceGetAccountSettingsApiTokenInstanceGetOK struct {
-	Avatar              OptURI    `json:"avatar"`
+	Avatar              OptString `json:"avatar"`
 	Phone               OptInt    `json:"phone"`
 	StateInstance       OptString `json:"stateInstance"`
 	ChatId              OptString `json:"chatId"`
@@ -5156,7 +5156,7 @@ type WaInstanceIdInstanceGetAccountSettingsApiTokenInstanceGetOK struct {
 }
 
 // GetAvatar returns the value of Avatar.
-func (s *WaInstanceIdInstanceGetAccountSettingsApiTokenInstanceGetOK) GetAvatar() OptURI {
+func (s *WaInstanceIdInstanceGetAccountSettingsApiTokenInstanceGetOK) GetAvatar() OptString {
 	return s.Avatar
 }
 
@@ -5181,7 +5181,7 @@ func (s *WaInstanceIdInstanceGetAccountSettingsApiTokenInstanceGetOK) GetHistory
 }
 
 // SetAvatar sets the value of Avatar.
-func (s *WaInstanceIdInstanceGetAccountSettingsApiTokenInstanceGetOK) SetAvatar(val OptURI) {
+func (s *WaInstanceIdInstanceGetAccountSettingsApiTokenInstanceGetOK) SetAvatar(val OptString) {
 	s.Avatar = val
 }
 
@@ -5750,16 +5750,16 @@ func (*WaInstanceIdInstanceGetAvatarApiTokenInstancePostBadRequestHeaders) waIns
 }
 
 type WaInstanceIdInstanceGetAvatarApiTokenInstancePostOK struct {
-	UrlAvatar OptURI `json:"urlAvatar"`
+	UrlAvatar OptString `json:"urlAvatar"`
 }
 
 // GetUrlAvatar returns the value of UrlAvatar.
-func (s *WaInstanceIdInstanceGetAvatarApiTokenInstancePostOK) GetUrlAvatar() OptURI {
+func (s *WaInstanceIdInstanceGetAvatarApiTokenInstancePostOK) GetUrlAvatar() OptString {
 	return s.UrlAvatar
 }
 
 // SetUrlAvatar sets the value of UrlAvatar.
-func (s *WaInstanceIdInstanceGetAvatarApiTokenInstancePostOK) SetUrlAvatar(val OptURI) {
+func (s *WaInstanceIdInstanceGetAvatarApiTokenInstancePostOK) SetUrlAvatar(val OptString) {
 	s.UrlAvatar = val
 }
 
@@ -6738,7 +6738,7 @@ func (*WaInstanceIdInstanceGetContactInfoApiTokenInstancePostBadRequestHeaders) 
 }
 
 type WaInstanceIdInstanceGetContactInfoApiTokenInstancePostOK struct {
-	Avatar      OptURI    `json:"avatar"`
+	Avatar      OptString `json:"avatar"`
 	Name        OptString `json:"name"`
 	ContactName OptString `json:"contactName"`
 	ChatId      OptString `json:"chatId"`
@@ -6747,7 +6747,7 @@ type WaInstanceIdInstanceGetContactInfoApiTokenInstancePostOK struct {
 }
 
 // GetAvatar returns the value of Avatar.
-func (s *WaInstanceIdInstanceGetContactInfoApiTokenInstancePostOK) GetAvatar() OptURI {
+func (s *WaInstanceIdInstanceGetContactInfoApiTokenInstancePostOK) GetAvatar() OptString {
 	return s.Avatar
 }
 
@@ -6777,7 +6777,7 @@ func (s *WaInstanceIdInstanceGetContactInfoApiTokenInstancePostOK) GetPhoneNumbe
 }
 
 // SetAvatar sets the value of Avatar.
-func (s *WaInstanceIdInstanceGetContactInfoApiTokenInstancePostOK) SetAvatar(val OptURI) {
+func (s *WaInstanceIdInstanceGetContactInfoApiTokenInstancePostOK) SetAvatar(val OptString) {
 	s.Avatar = val
 }
 
@@ -14200,7 +14200,7 @@ func (*WaInstanceIdInstanceSetGroupPictureApiTokenInstancePostBadRequestHeaders)
 
 type WaInstanceIdInstanceSetGroupPictureApiTokenInstancePostOK struct {
 	Reason          OptString `json:"reason"`
-	UrlAvatar       OptURI    `json:"urlAvatar"`
+	UrlAvatar       OptString `json:"urlAvatar"`
 	SetGroupPicture OptBool   `json:"setGroupPicture"`
 }
 
@@ -14210,7 +14210,7 @@ func (s *WaInstanceIdInstanceSetGroupPictureApiTokenInstancePostOK) GetReason() 
 }
 
 // GetUrlAvatar returns the value of UrlAvatar.
-func (s *WaInstanceIdInstanceSetGroupPictureApiTokenInstancePostOK) GetUrlAvatar() OptURI {
+func (s *WaInstanceIdInstanceSetGroupPictureApiTokenInstancePostOK) GetUrlAvatar() OptString {
 	return s.UrlAvatar
 }
 
@@ -14225,7 +14225,7 @@ func (s *WaInstanceIdInstanceSetGroupPictureApiTokenInstancePostOK) SetReason(va
 }
 
 // SetUrlAvatar sets the value of UrlAvatar.
-func (s *WaInstanceIdInstanceSetGroupPictureApiTokenInstancePostOK) SetUrlAvatar(val OptURI) {
+func (s *WaInstanceIdInstanceSetGroupPictureApiTokenInstancePostOK) SetUrlAvatar(val OptString) {
 	s.UrlAvatar = val
 }
 
@@ -14537,9 +14537,9 @@ func (*WaInstanceIdInstanceSetProfilePictureApiTokenInstancePostBadRequestHeader
 }
 
 type WaInstanceIdInstanceSetProfilePictureApiTokenInstancePostOK struct {
-	Reason            jx.Raw  `json:"reason"`
-	UrlAvatar         OptURI  `json:"urlAvatar"`
-	SetProfilePicture OptBool `json:"setProfilePicture"`
+	Reason            jx.Raw    `json:"reason"`
+	UrlAvatar         OptString `json:"urlAvatar"`
+	SetProfilePicture OptBool   `json:"setProfilePicture"`
 }
 
 // GetReason returns the value of Reason.
@@ -14548,7 +14548,7 @@ func (s *WaInstanceIdInstanceSetProfilePictureApiTokenInstancePostOK) GetReason(
 }
 
 // GetUrlAvatar returns the value of UrlAvatar.
-func (s *WaInstanceIdInstanceSetProfilePictureApiTokenInstancePostOK) GetUrlAvatar() OptURI {
+func (s *WaInstanceIdInstanceSetProfilePictureApiTokenInstancePostOK) GetUrlAvatar() OptString {
 	return s.UrlAvatar
 }
 
@@ -14563,7 +14563,7 @@ func (s *WaInstanceIdInstanceSetProfilePictureApiTokenInstancePostOK) SetReason(
 }
 
 // SetUrlAvatar sets the value of UrlAvatar.
-func (s *WaInstanceIdInstanceSetProfilePictureApiTokenInstancePostOK) SetUrlAvatar(val OptURI) {
+func (s *WaInstanceIdInstanceSetProfilePictureApiTokenInstancePostOK) SetUrlAvatar(val OptString) {
 	s.UrlAvatar = val
 }
 
@@ -16349,16 +16349,16 @@ func (*WaInstanceIdInstanceUploadFileApiTokenInstancePostBadRequestHeaders) waIn
 }
 
 type WaInstanceIdInstanceUploadFileApiTokenInstancePostOK struct {
-	UrlFile OptURI `json:"urlFile"`
+	UrlFile OptString `json:"urlFile"`
 }
 
 // GetUrlFile returns the value of UrlFile.
-func (s *WaInstanceIdInstanceUploadFileApiTokenInstancePostOK) GetUrlFile() OptURI {
+func (s *WaInstanceIdInstanceUploadFileApiTokenInstancePostOK) GetUrlFile() OptString {
 	return s.UrlFile
 }
 
 // SetUrlFile sets the value of UrlFile.
-func (s *WaInstanceIdInstanceUploadFileApiTokenInstancePostOK) SetUrlFile(val OptURI) {
+func (s *WaInstanceIdInstanceUploadFileApiTokenInstancePostOK) SetUrlFile(val OptString) {
 	s.UrlFile = val
 }
 
